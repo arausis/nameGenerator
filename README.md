@@ -1,0 +1,1 @@
+The attatched PDF is a lesson plan to practice deep learning and backprop, created by Claude. This repo is a place for me to go through the lesson plan, and build the Name Generator project. I plan to includes notes and intermediate logic in this repo as well, although some notes may be taken on paper or in Obsidian.
